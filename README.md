@@ -1,6 +1,6 @@
 # SEGPrompt: Structural Entropy Guided Graph Prompt Learning for Multi-Domain Pre-Training
 
-Official anonymous implementation for AAAI 2027 submission **#35012**.
+Official implementation for AAAI 2027.
 
 ## Overview
 
